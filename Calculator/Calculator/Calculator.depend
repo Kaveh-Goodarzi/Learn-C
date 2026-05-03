@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1776431562 source:d:\software engineer\newlang\c\train\calculator\calculator\main.c
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+	<string.h>
+
